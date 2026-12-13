@@ -8,7 +8,6 @@
 
 [接手已有项目](https://github.com/AmberHan/software-analysis-lab/tree/main/playbooks/project-takeover)　·　[编写任务规格](https://github.com/AmberHan/software-analysis-lab/blob/main/templates/task-spec.md)　·　[团队 AI 编程](https://github.com/AmberHan/software-analysis-lab/blob/main/docs/team-ai-workflow.md)　·　[精简 Agent 指令](https://github.com/AmberHan/software-analysis-lab/blob/main/prompts/07-agent-text-audit.md)
 
-## 算法与实验
+## 量子线路优化
 
-- **量子计算**　用[图搜索](https://github.com/AmberHan/Circuit_BFS)寻找实现目标矩阵的电路，研究如何用[模板匹配](https://github.com/AmberHan/OracleOptimise)减少量子门。
-- **自然语言处理**　从[昆曲文本](https://github.com/AmberHan/Train)中提取颜色和意象，用[知识图谱](https://github.com/AmberHan/FMM)分析《临川四梦》中的曲牌分布。
+给定一个目标矩阵，怎样找到实现它的电路？我用[广度优先搜索](https://github.com/AmberHan/Circuit_BFS)探索可行线路，再用[模板匹配](https://github.com/AmberHan/OracleOptimise)减少量子门的数量。
