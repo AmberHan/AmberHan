@@ -4,13 +4,13 @@
 
 ## 开源项目
 
-**[Software Analysis Lab](https://github.com/AmberHan/software-analysis-lab/blob/main/README.zh-CN.md)**
+**[Software Analysis Lab](https://github.com/AmberHan/software-analysis-lab/blob/main/README.zh-CN.md)** · 软件逆向分析
 
-产品文档里一句「支持离线」，往往没说清楚断网后还能做什么。我写了个本地工具，把几家产品的说法和出处并排列出来，方便逐条核对。读源码时，也能用它查一个函数的调用方和相关测试。
+我用它拆解一款软件，弄清楚它有哪些功能、这些功能是怎么实现的。可以先看安装包里有哪些资源，有源码时再顺着函数调用，找到具体的实现代码。
 
-**[Vibe Coding Standards](https://github.com/AmberHan/vibe-coding-standards/blob/main/README.zh-CN.md)**
+**[Vibe Coding Standards](https://github.com/AmberHan/vibe-coding-standards/blob/main/README.zh-CN.md)** · 代码维护
 
-给任务列表加个「只看未完成」的开关，筛出来的任务一条没错，顺序却反了。这是我写的一道[代码评审练习](https://github.com/AmberHan/vibe-coding-standards/blob/main/examples/first-change.md)。仓库里还放了我和 AI 一起改代码时用的任务模板、评审清单和验证脚本。
+这是我和 AI 一起维护老项目时用的一套规范。修 bug、加功能之前，先弄清哪些代码需要改、哪些行为要保留。改完再跑一遍测试，确认原来的功能还能正常用。
 
 **[han-motion-skills](https://github.com/AmberHan/han-motion-skills)**
 
