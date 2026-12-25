@@ -4,10 +4,6 @@
 
 ## 开源项目
 
-**[CaseJudge-Qwen4-35B-A3B-LoRA](https://github.com/AmberHan/CaseJudge-Qwen4-35B-A3B-LoRA)** · 大模型微调
-
-给 Qwen4-35B-A3B 微调的 LoRA 插件，专门研判中文犯罪案件文本。输入案件描述、聊天对话或举报文本，输出固定格式的 JSON：风险等级、犯罪类型、证据原句、判断理由、情绪升级等级，可以直接解析入库。训练数据从 25 万+ 条中文案件语料里去重、清洗，按涉嫌 / 正常 / 灰色配比精选，训练和选型都以漏判率优先。300 步先行版在内部评测中，综合卷（1000 条）准确率 0.868、诈骗专项卷（500 条）0.914；3000 步正式版训练中，权重训完评测后发布，Hugging Face 和 ModelScope 上有同步仓库。
-
 **[Software Analysis Lab](https://github.com/AmberHan/software-analysis-lab/blob/main/README.zh-CN.md)** · 软件逆向分析
 
 我用它拆解一款软件，弄清楚它有哪些功能、这些功能是怎么实现的。可以先看安装包里有哪些资源，有源码时再顺着函数调用，找到具体的实现代码。
@@ -15,6 +11,10 @@
 **[Vibe Coding Standards](https://github.com/AmberHan/vibe-coding-standards/blob/main/README.zh-CN.md)** · 代码维护
 
 这是我和 AI 一起维护老项目时用的一套规范。修 bug、加功能之前，先弄清哪些代码需要改、哪些行为要保留。改完再跑一遍测试，确认原来的功能还能正常用。
+
+**[CaseJudge-Qwen4-35B-A3B-LoRA](https://github.com/AmberHan/CaseJudge-Qwen4-35B-A3B-LoRA)** · 大模型微调
+
+给 Qwen4-35B-A3B 微调的 LoRA 插件，专门研判中文犯罪案件文本。输入案件描述、聊天对话或举报文本，输出固定格式的 JSON：风险等级、犯罪类型、证据原句、判断理由、情绪升级等级，可以直接解析入库。训练数据从 25 万+ 条中文案件语料里去重、清洗，按涉嫌 / 正常 / 灰色配比精选，训练和选型都以漏判率优先。300 步先行版在内部评测中，综合卷（1000 条）准确率 0.868、诈骗专项卷（500 条）0.914；3000 步正式版训练中，权重训完评测后发布，Hugging Face 和 ModelScope 上有同步仓库。
 
 **[han-motion-skills](https://github.com/AmberHan/han-motion-skills)**
 
