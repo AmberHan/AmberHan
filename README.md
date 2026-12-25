@@ -1,8 +1,12 @@
 <img src="./amberhan.svg" width="100%" alt="AmberHan · 月下行舟与量子线路">
 
-我是 AmberHan，平时写 Python 和 C++。最近除了维护老项目，也在试着用代码剪片子、做音乐。
+我是 AmberHan，平时写 Python 和 C++。最近除了维护老项目，也在做大模型微调，还试着用代码剪片子、做音乐。
 
 ## 开源项目
+
+**[CaseJudge-Qwen4-35B-A3B-LoRA](https://github.com/AmberHan/CaseJudge-Qwen4-35B-A3B-LoRA)** · 大模型微调
+
+给 Qwen4-35B-A3B 微调的 LoRA 插件，专门研判中文犯罪案件文本。输入案件描述、聊天对话或举报文本，输出固定格式的 JSON：风险等级、犯罪类型、证据原句、判断理由、情绪升级等级，可以直接解析入库。训练数据从 25 万+ 条中文案件语料里去重、清洗，按涉嫌 / 正常 / 灰色配比精选，训练和选型都以漏判率优先。300 步先行版在内部评测中，综合卷（1000 条）准确率 0.868、诈骗专项卷（500 条）0.914；3000 步正式版训练中，权重训完评测后发布，Hugging Face 和 ModelScope 上有同步仓库。
 
 **[Software Analysis Lab](https://github.com/AmberHan/software-analysis-lab/blob/main/README.zh-CN.md)** · 软件逆向分析
 
