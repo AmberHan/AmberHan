@@ -19,7 +19,3 @@
 **[han-motion-skills](https://github.com/AmberHan/han-motion-skills)**
 
 做城市宣传片时，可以把不同城市的地平线对齐成同一道圆弧，踩着鼓点切换镜头。这套工具也能做歌词 MV、用真乐器采样编曲。我在 [wish-motion/skills](https://github.com/wish-motion/skills) 的基础上补充了跨平台配置和渲染中断后的恢复说明。
-
-**[OracleOptimise](https://github.com/AmberHan/OracleOptimise)**
-
-早年做量子线路优化时，我试着用图匹配和模板替换来减少 Oracle 线路里的量子门。仓库里保留了 Deutsch 和 Grover 算法的测试数据，以及优化后的线路文件。
